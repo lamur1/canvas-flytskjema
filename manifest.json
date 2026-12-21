@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Flytskjema for tag-sett",
-  "version": "2026.12.21.846",
+  "version": "2026.12.21.851",
   "description": "Viser hvordan elever med ulike tag-sett går gjennom modulene i et Canvas-kurs. Bare lesing, bare for lærere.",
   "permissions": [
     "activeTab",
