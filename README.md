@@ -42,6 +42,7 @@ Leser de 15 første modulene (leksjonene) og sider, oppgaver, quizer og diskusjo
 i modulene er ikke med.
 
 ## Filer
+- `ikon/` – ikonet (mini-flytskjema) i 16/32/48/128 px; `ikon/lag_ikon.py` tegner det på nytt (Python + Pillow)
 - `manifest.json` – utvidelsen (Manifest V3; rettigheter: `activeTab`, `scripting`, `storage` – ingen faste nettstedstilganger)
 - `popup.html`, `popup.js`, `popup.css` – vinduet fra ikonet: forklaring, kurs, start-knapp
 - `les.js` – leser kurset (kjøres i Canvas-fanen)
