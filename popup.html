@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="nb"><head><meta charset="utf-8">
+<title>Flytskjema for tag-sett</title>
+<link rel="stylesheet" href="popup.css">
+</head><body>
+<h1>Flytskjema for tag-sett</h1>
+<p class="hva">Viser hvordan elever med ulike tag-sett går gjennom leksjonene i kurset: felles innhold, sporene 🔷&nbsp;F og 🟦&nbsp;O i hvert område, og hvilke elementer en elev med et valgt tag-sett møter.</p>
+
+<section class="kurs" aria-live="polite">
+  <div class="etikett">Kurset som leses</div>
+  <div id="kursnavn" class="navn">Finner kurset …</div>
+  <div id="kursinfo" class="info"></div>
+</section>
+
+<button id="start" disabled>▶ Generer flytskjema</button>
+<p id="status" class="status" role="status"></p>
+
+<div class="steg">
+  <div class="etikett">Når du klikker</div>
+  <ol>
+    <li>Utvidelsen leser modulene og tildelingene i kurset. Det tar 20–30 sekunder. Framdriften vises øverst til høyre i Canvas.</li>
+    <li>Flytskjemaet åpnes i en ny fane, ved siden av kurset.</li>
+  </ol>
+</div>
+<div class="trygt">
+  <div class="etikett">Trygt å bruke</div>
+  <ul>
+    <li><b>Bare lesing.</b> Ingenting skrives eller endres i Canvas.</li>
+    <li><b>Ingen elevdata.</b> Elevlister, svar og karakterer verken lagres eller vises. Flytskjemaet bygger bare på innholdet i kurset: moduler, titler, tagger og tekst.</li>
+    <li><b>Lagres bare i nettleseren din.</b> Det siste flytskjemaet blir liggende til du lager et nytt eller fjerner utvidelsen. Ingenting sendes noe sted.</li>
+  </ul>
+</div>
+<p class="smaa">Krever lærertilgang i kurset. Flytskjemaet er et øyeblikksbilde fra da kurset ble lest.</p>
+<script src="popup.js"></script>
+</body></html>

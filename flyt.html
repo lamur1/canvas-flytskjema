@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flytskjema</title>
+<link rel="stylesheet" href="flyt.css">
+<style>
+/* tillegg for utvidelsen (ingen minutter): antall elementer i stedet for minutter, merke for avvik */
+.tid{font-variant-numeric:tabular-nums}
+.chip.avvik{color:var(--endr);border:1px solid var(--endr)}
+.box.ingen{border-style:dashed}
+/* starten av innholdet: høyst to linjer, hele teksten ved musepeker */
+.box .d.start{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--soft)}
+/* stikkord (overskriftene i elementet) og fakta-merker (ord, film, lyd, H5P, levering …) */
+.box .d.stikk{font-size:12.5px;color:var(--soft);font-style:italic;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.box .fakta{display:flex;flex-wrap:wrap;gap:3px 4px;margin-top:4px}
+.box .fakta b{font-weight:500;font-size:11.5px;line-height:1.5;color:var(--soft);background:color-mix(in srgb,var(--line) 35%,transparent);border-radius:999px;padding:0 7px;white-space:nowrap}
+#feil{background:var(--varsel);border-radius:12px;padding:12px 16px}
+</style>
+</head><body>
+<main>
+<h1 id="topp">Flytskjema</h1>
+<p class="lead" id="hva">Leser …</p>
+<p class="lead"><b>Slik leser du det:</b> Velg et tag-sett og se hvilke elementer en elev med de taggene møter i hver leksjon. Strekene følger veien nedover. Hvert område er en gaffel med 🔷 F til venstre og 🟦 O til høyre, og strekene krysser der eleven har ulikt spor i to områder etter hverandre.</p>
+<div id="feil" hidden></div>
+
+<div class="kort" id="oppsett">
+<h2>Se leksjonene med disse taggene</h2>
+<div class="valg" id="valg"></div>
+<div class="tall" id="tall"></div>
+</div>
+
+<details class="alle"><summary>Sammenlign alle 16 tag-sett</summary>
+<p class="lead" style="margin:8px 0">Klikk på en rad for å se den i flytskjemaet. Tallene er elementer eleven møter.</p>
+<div class="scroll"><table id="alle"><thead><tr><th class="ik"><span>👀</span><span>📝</span><span>📚</span><span>💬</span></th><th>Elementer i alt</th><th>Færrest i en leksjon</th><th>Flest i en leksjon</th></tr></thead><tbody></tbody></table></div></details>
+
+<div class="bar"><span class="vis"><button id="m-tag" aria-pressed="true">Med tag-sett</button><button id="m-alt" aria-pressed="false">Vis alt</button></span><span class="prof tag" id="prof"></span><a class="endre" href="#oppsett">Endre tag-sett</a><nav class="nav" id="nav"></nav><div class="sporhode" aria-hidden="true"><span class="F">🔷 F-spor</span><span class="A">Felles</span><span class="O">🟦 O-spor</span></div></div>
+<div class="leg"><span><i style="background:var(--felles);border:1px solid var(--felleskant)"></i>Felles</span><span><i style="background:var(--f-soft);border:1px solid var(--f)"></i>🔷 F</span><span><i style="background:var(--o-soft);border:1px solid var(--o)"></i>🟦 O</span><span><i style="border:1.5px dashed var(--tomkant)"></i>Sporet har ingenting her</span><span><i style="background:var(--vei)"></i>Veien med valgt tag-sett</span><span><b class="chip todo">🛠️</b> må redigeres</span><span><b class="chip avvik">⚠</b> se merknad på boksen</span></div>
+<div id="bord"></div>
+<p class="note" id="note">Bare lesing: ingenting er endret i Canvas, og ingen elevdata er hentet. Tag-settene er tenkte elever. Viser sider, oppgaver, quizer og diskusjoner i de 15 første modulene; filer, lenker og overskrifter er ikke med.</p>
+</main>
+<script src="flyt.js"></script>
+</body></html>
